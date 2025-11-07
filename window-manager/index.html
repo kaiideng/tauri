@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tauri 窗口管理器</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        margin: 20px;
+        background-color: #f0f0f0;
+      }
+      .container {
+        max-width: 800px;
+        margin: 0 auto;
+        background: white;
+        padding: 20px;
+        border-radius: 8px;
+        box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      }
+      h1 {
+        text-align: center;
+        color: #333;
+      }
+      .controls {
+        display: flex;
+        gap: 10px;
+        margin-bottom: 20px;
+        flex-wrap: wrap;
+      }
+      button {
+        padding: 10px 20px;
+        font-size: 14px;
+        cursor: pointer;
+        background-color: #4CAF50;
+        color: white;
+        border: none;
+        border-radius: 4px;
+      }
+      button:hover {
+        background-color: #45a049;
+      }
+      .window-list {
+        margin-bottom: 20px;
+      }
+      .window-item {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        padding: 10px;
+        border: 1px solid #ddd;
+        border-radius: 4px;
+        margin-bottom: 10px;
+        background-color: #f9f9f9;
+      }
+      .window-item button {
+        background-color: #f44336;
+      }
+      .window-item button:hover {
+        background-color: #da190b;
+      }
+      .window-item .toggle-topmost {
+        background-color: #2196F3;
+      }
+      .window-item .toggle-topmost:hover {
+        background-color: #0b7dda;
+      }
+      .opacity-control {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+      .opacity-control input[type="range"] {
+        width: 100px;
+      }
+      .resources {
+        margin-top: 20px;
+        padding: 10px;
+        background-color: #f0f8ff;
+        border-radius: 4px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Tauri 窗口管理器</h1>
+      
+      <div class="controls">
+        <button id="create-window">创建新窗口</button>
+        <button id="save-layout">保存布局</button>
+        <button id="restore-layout">恢复布局</button>
+      </div>
+      
+      <div class="window-list" id="window-list">
+        <!-- 窗口列表将动态生成 -->
+      </div>
+      
+      <div class="resources">
+        <h3>系统资源</h3>
+        <div id="resources-info">
+          <!-- 资源信息将动态更新 -->
+        </div>
+      </div>
+    </div>
+    
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
